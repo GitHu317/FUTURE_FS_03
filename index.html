@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Addis Sports - Premium Sports & Gym Equipment in Addis Ababa, Ethiopia.">
+  <meta name="keywords" content="Addis Sports, Gym Equipment Ethiopia, Football Gear Addis Ababa, Running Shoes">
+  <meta name="author" content="Addis Sports">
+  <title>Addis Sports | Elite Performance Gear</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle>
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+    </symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+      <circle cx="12" cy="7" r="4"></circle>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="8"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+    </symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+    </symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </symbol>
+  </svg>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>📍 Arat Kilo, Addis Ababa</span>
+        <span class="divider">|</span>
+        <span>📞 +251 911 234 567</span>
+      </div>
+      <div class="top-bar-center">
+        <strong>🔥 Free Delivery on orders over 5,000 ETB!</strong>
+      </div>
+      <div class="top-bar-right">
+        
+        <a href="#">abc@gmail.com</a>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle Theme">
+          <svg><use href="#icon-sun"></use></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="mainHeader">
+    <div class="container header-inner">
+      
+      <button class="mobile-toggle icon-btn" id="mobileMenuBtn">
+        <svg><use href="#icon-menu"></use></svg>
+      </button>
+
+      <a href="#" class="brand-logo">
+        Addis<span class="text-accent">Sports</span>.
+      </a>
+
+      <nav class="desktop-nav">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active">Home</a>
+          </li>
+                    <li class="nav-item"><a href="#categories" class="nav-link">Categories</a></li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#shop" class="nav-link">Shop Gear</a>
+           
+          </li>
+          <li class="nav-item"><a href="#about" class="nav-link">Our Story</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-btn" aria-label="Search">
+          <svg><use href="#icon-search"></use></svg>
+        </button>
+        <button class="icon-btn user-btn" aria-label="User Account">
+          <svg><use href="#icon-user"></use></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartToggleBtn" aria-label="Shopping Cart">
+          <svg><use href="#icon-cart"></use></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+   
+
+    </div>
+  </header>
+
+  <div class="mobile-sidebar" id="mobileSidebar">
+    <div class="sidebar-header">
+      <span class="brand-logo">Addis<span class="text-accent">Sports</span></span>
+      <button class="icon-btn" id="closeSidebarBtn">
+        <svg><use href="#icon-close"></use></svg>
+      </button>
+    </div>
+    <div class="sidebar-body">
+      <ul class="mobile-nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop All Gear</a></li>
+        <li><a href="#">Football</a></li>
+        <li><a href="#">Running</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="overlay" id="mobileOverlay"></div>
+
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="icon-btn" id="closeCartBtn">
+        <svg><use href="#icon-close"></use></svg>
+      </button>
+    </div>
+    <div class="cart-body" id="cartItemsContainer">
+      <div class="empty-cart-msg">Your cart is currently empty.</div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Subtotal:</span>
+        <span id="cartTotalAmount">0.00 ETB</span>
+      </div>
+      <p class="taxes-msg">Taxes and shipping calculated at checkout.</p>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Secure Checkout</button>
+    </div>
+  </div>
+  <div class="overlay" id="cartOverlay"></div>
+
+  <div class="modal" id="quickViewModal">
+    <div class="modal-dialog">
+      <button class="close-modal icon-btn" id="closeModalBtn">
+        <svg><use href="#icon-close"></use></svg>
+      </button>
+      <div class="modal-content" id="modalContent">
+        </div>
+    </div>
+  </div>
+  <div class="overlay" id="modalOverlay"></div>
+
+  <main>
+    
+    <section id="home" class="hero-slider">
+      <div class="slide active" style="background-image: url('https://plus.unsplash.com/premium_photo-1661301057249-bd008eebd06a?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+        <div class="slide-overlay"></div>
+        <div class="container slide-content reveal-up">
+          <span class="subtitle">Welcome to Addis Sports</span>
+          <h1 class="title">Elevate Your<br><span class="text-accent">Performance</span></h1>
+          <p class="desc">Equipping Ethiopia's athletes with world-class gear. From professional football to long-distance running, find everything you need to dominate.</p>
+          <div class="btn-group">
+            <a href="#shop" class="btn btn-primary btn-lg">Shop Collection</a>
+            <a href="#about" class="btn btn-outline btn-lg">Discover Our Story</a>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <div class="slider-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="brand-marquee">
+      <div class="marquee-track">
+        <span>OFFICIAL PARTNERS</span> <span class="dot-separator">•</span>
+        <span>NIKE</span> <span class="dot-separator">•</span>
+        <span>ADIDAS</span> <span class="dot-separator">•</span>
+        <span>PUMA</span> <span class="dot-separator">•</span>
+        <span>UNDER ARMOUR</span> <span class="dot-separator">•</span>
+        <span>ASICS</span> <span class="dot-separator">•</span>
+        <span>OFFICIAL PARTNERS</span> <span class="dot-separator">•</span>
+        <span>NIKE</span> <span class="dot-separator">•</span>
+        <span>ADIDAS</span> <span class="dot-separator">•</span>
+        <span>PUMA</span> <span class="dot-separator">•</span>
+        <span>UNDER ARMOUR</span> <span class="dot-separator">•</span>
+        <span>ASICS</span> <span class="dot-separator">•</span>
+      </div>
+    </div>
+
+
+
+    <section id="categories" class="section categories-section">
+      <div class="container">
+        <div class="section-header text-center reveal-up">
+          <span class="section-subtitle">Shop by Sport</span>
+          <h2 class="section-title">Popular Categories</h2>
+          <p class="section-desc">Find specialized equipment tailored to your discipline.</p>
+        </div>
+
+        <div class="cat-grid">
+          <a  class="cat-card reveal-up" style="transition-delay: 0.1s;">
+            <img src="https://www.nbc.com/sites/nbcblog/files/styles/scale_862/public/2024/07/paris-2024-olympics-soccer.jpg" alt="Football">
+            <div class="cat-content">
+              <h3>Football</h3>
+              <span>120+ Items</span>
+            </div>
+          </a>
+          <a  class="cat-card reveal-up" style="transition-delay: 0.2s;">
+            <img src="https://images.unsplash.com/photo-1536922246289-88c42f957773?q=80&w=2104" alt="Running">
+            <div class="cat-content">
+              <h3>Running</h3>
+              <span>85+ Items</span>
+            </div>
+          </a>
+          <a  class="cat-card reveal-up" style="transition-delay: 0.3s;">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070" alt="Gym">
+            <div class="cat-content">
+              <h3>Gym & Fitness</h3>
+              <span>200+ Items</span>
+            </div>
+          </a>
+          <a  class="cat-card reveal-up" style="transition-delay: 0.4s;">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?q=80&w=2071" alt="Basketball">
+            <div class="cat-content">
+              <h3>Basketball</h3>
+              <span>50+ Items</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="section shop-section bg-alt">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-subtitle">Our Inventory</span>
+            <h2 class="section-title">Featured Gear</h2>
+          </div>
+          <div class="filter-controls" id="filterControls">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="football">Football</button>
+            <button class="filter-btn" data-filter="running">Running</button>
+            <button class="filter-btn" data-filter="gym">Gym</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <div class="skeleton-card"></div><div class="skeleton-card"></div>
+          <div class="skeleton-card"></div><div class="skeleton-card"></div>
+          <div class="skeleton-card"></div><div class="skeleton-card"></div>
+          <div class="skeleton-card"></div><div class="skeleton-card"></div>
+        </div>
+        
+  
+      </div>
+    </section>
+
+   
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="split-layout">
+          <div class="split-image reveal-left">
+            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=80&w=1935" alt="Store Front" class="img-fluid rounded-lg shadow-lg">
+            <div class="experience-badge">
+              <strong>10+</strong>
+              <span>Years of Excellence</span>
+            </div>
+          </div>
+          <div class="split-text reveal-right">
+            <span class="section-subtitle">Our Story</span>
+            <h2 class="section-title">Empowering Ethiopian Athletes</h2>
+            <p>Addis Sports was founded with a single mission: to provide the highest quality sports equipment to the passionate athletes of Ethiopia. We know that in a country famous for its world-record-breaking runners and dedicated football fans, subpar gear simply won't cut it.</p>
+            <p>Located in the heart of Arat Kilo, we supply schools, professional clubs, commercial gyms, and individual fitness enthusiasts. We don't just sell equipment; we equip champions.</p>
+            
+            <ul class="check-list">
+              <li><svg><use href="#icon-star"></use></svg> Sourced from global top-tier brands</li>
+              <li><svg><use href="#icon-star"></use></svg> Rigorously tested for durability</li>
+              <li><svg><use href="#icon-star"></use></svg> Expert staff ready to advise</li>
+            </ul>
+            
+            <a href="#contact" class="btn btn-outline mt-3">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section bg-alt">
+      <div class="container">
+        <div class="contact-grid">
+          
+          <div class="contact-info reveal-up">
+            <h2 class="section-title">Visit Our Store</h2>
+            <p>Have questions about bulk orders or specific gear? Reach out to our team.</p>
+            
+            <div class="info-item">
+              <div class="icon-box">📍</div>
+              <div>
+                <h4>Address</h4>
+                <p>Arat Kilo, Next to the Monument<br>Addis Ababa, Ethiopia</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon-box">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p>+251 911 234 567<br>+251 115 554 321</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon-box">⏰</div>
+              <div>
+                <h4>Working Hours</h4>
+                <p>Mon - Sat: 8:30 AM - 7:00 PM<br>Sunday: Closed</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal-up" style="transition-delay: 0.2s;">
+            <form id="contactForm" class="custom-form">
+              <h3>Send a Message</h3>
+              <div class="form-group">
+                <input type="text" id="name" required placeholder=" ">
+                <label for="name">Full Name</label>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" required placeholder=" ">
+                <label for="email">Email Address</label>
+              </div>
+              <div class="form-group">
+                <select id="subject" required>
+                  <option value="" disabled selected>Select Subject</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="bulk">Bulk Order for Gym/School</option>
+                  <option value="support">Product Support</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <textarea id="message" rows="4" required placeholder=" "></textarea>
+                <label for="message">Your Message</label>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            </form>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+ 
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col brand-col">
+          <a href="#" class="brand-logo mb-2 d-inline-block">
+            Addis<span class="text-accent">Sports</span>.
+          </a>
+          <p class="footer-desc">The premier destination for high-performance sports and fitness equipment in Ethiopia. Empowering your journey since 2016.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook" class="icon-btn"><svg><use href="#icon-user"></use></svg></a>
+            <a href="#" aria-label="Twitter" class="icon-btn"><svg><use href="#icon-cart"></use></svg></a>
+            <a href="#" aria-label="Instagram" class="icon-btn"><svg><use href="#icon-heart"></use></svg></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop All</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col" id="filterControls">
+          <h4>Categories</h4>
+          <ul class="footer-links" >
+            <li><a  data-filter="football">Football Gear</a></li>
+            <li><a data-filter="running">Running Shoes</a></li>
+            <li><a data-filter="gym">Gym Equipment</a></li>
+            <li><a data-filter="all">ALL products</a></li>
+          </ul>
+        </div>
+        
+       
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Addis Sports. All Rights Reserved. Built with passion in Ethiopia 🇪🇹.</p>
+      
+      </div>
+    </div>
+  </footer>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+</body>
+</html>
